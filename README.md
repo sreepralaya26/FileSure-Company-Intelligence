@@ -1,4 +1,4 @@
-# 🏢 FileShore – Company Intelligence
+# 🏢 FileSure – Company Intelligence
 
 ### 🔍 A Smarter Way to Explore and Discover Indian Company Information
 
